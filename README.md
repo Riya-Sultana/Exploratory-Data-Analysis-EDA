@@ -51,13 +51,9 @@ The main objectives of this analysis are to answer questions like:
 ---
 
 ##  Files in Repository  
-- `EDA PROJECT.ipynb` → Jupyter Notebook with full analysis.  
-- `Flats_MultiCity_Raw.csv` → Raw dataset.  
-- `Flats_MultiCity_Clean.csv` → Cleaned dataset.  
-- `MagicBricks_data cleaned.csv` → Final processed data.   
+- `EDA PROJECT.ipynb` → Jupyter Notebook with full analysis.    
 
 ---
-
-##  Author  
+  
 **Riya Sultana**  
 *Aspiring Data Scientist | Python | SQL | Data Analytics*  
